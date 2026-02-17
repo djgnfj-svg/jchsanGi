@@ -67,6 +67,15 @@ async function getQuizData(sessionId) {
   } else if (sessionId === '8') {
     basePath = path.join(process.cwd(), 'problem2023', 'third');
     return fetchQuizDataFromPath(basePath);
+  } else if (sessionId === '9') {
+    basePath = path.join(process.cwd(), 'problem2022', 'first');
+    return fetchQuizDataFromPath(basePath);
+  } else if (sessionId === '10') {
+    basePath = path.join(process.cwd(), 'problem2022', 'second');
+    return fetchQuizDataFromPath(basePath);
+  } else if (sessionId === '11') {
+    basePath = path.join(process.cwd(), 'problem2022', 'third');
+    return fetchQuizDataFromPath(basePath);
   }
   return null;
 }
@@ -80,6 +89,9 @@ const sessionDetails = {
   6: { title: '정보처리산업기사 2023년 1회' },
   7: { title: '정보처리산업기사 2023년 2회' },
   8: { title: '정보처리산업기사 2023년 3회' },
+  9: { title: '정보처리산업기사 2022년 1회' },
+  10: { title: '정보처리산업기사 2022년 2회' },
+  11: { title: '정보처리산업기사 2022년 3회' },
 };
 
 // Reverting to an async component, but using `await` on params, which seems to be
