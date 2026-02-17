@@ -52,14 +52,20 @@ async function getQuizData(sessionId) {
   if (sessionId === '1') {
     basePath = path.join(process.cwd(), 'problem2024', 'first');
     return fetchQuizDataFromPath(basePath);
-  } else if (sessionId === '4') {
+  } else if (sessionId === '4' || sessionId === '2') {
     basePath = path.join(process.cwd(), 'problem2024', 'second');
     return fetchQuizDataFromPath(basePath);
-  } else if (sessionId === '5') {
+  } else if (sessionId === '5' || sessionId === '3') {
     basePath = path.join(process.cwd(), 'problem2024', 'third');
     return fetchQuizDataFromPath(basePath);
   } else if (sessionId === '6') {
     basePath = path.join(process.cwd(), 'problem2023', 'first');
+    return fetchQuizDataFromPath(basePath);
+  } else if (sessionId === '7') {
+    basePath = path.join(process.cwd(), 'problem2023', 'second');
+    return fetchQuizDataFromPath(basePath);
+  } else if (sessionId === '8') {
+    basePath = path.join(process.cwd(), 'problem2023', 'third');
     return fetchQuizDataFromPath(basePath);
   }
   return null;
@@ -67,9 +73,13 @@ async function getQuizData(sessionId) {
 
 const sessionDetails = {
   1: { title: '정보처리산업기사 2024년 1회' },
+  2: { title: '정보처리산업기사 2024년 2회' },
+  3: { title: '정보처리산업기사 2024년 3회' },
   4: { title: '정보처리산업기사 2024년 2회' },
   5: { title: '정보처리산업기사 2024년 3회' },
   6: { title: '정보처리산업기사 2023년 1회' },
+  7: { title: '정보처리산업기사 2023년 2회' },
+  8: { title: '정보처리산업기사 2023년 3회' },
 };
 
 // Reverting to an async component, but using `await` on params, which seems to be
