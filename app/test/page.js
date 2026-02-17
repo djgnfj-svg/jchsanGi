@@ -4,6 +4,8 @@ import { Book, ChevronRight } from 'lucide-react';
 const testSessions = [
   { id: 1, title: '정보처리산업기사 2024년 1회', description: '새롭게 추가된 2024년 1회 기출문제입니다.' },
   { id: 4, title: '정보처리산업기사 2024년 2회', description: '새롭게 추가된 2024년 2회 기출문제입니다.' },
+  { id: 5, title: '정보처리산업기사 2024년 3회', description: '새롭게 추가된 2024년 3회 기출문제입니다.' },
+  { id: 6, title: '\uC815\uBCF4\uCC98\uB9AC\uC0B0\uC5C5\uAE30\uC0AC 2023\uB144 1\uD68C', description: '\uC0C8\uB86D\uAC8C \uCD94\uAC00\uB41C 2023\uB144 1\uD68C \uAE30\uCD9C\uBB38\uC81C\uC785\uB2C8\uB2E4.' },
 ];
 
 export default function TestSelectionPage() {
